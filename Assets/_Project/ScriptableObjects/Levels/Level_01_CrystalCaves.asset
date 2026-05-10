@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66e914a7693c5d34b8a352bcd76d7843, type: 3}
+  m_Name: Level_01_CrystalCaves
+  m_EditorClassIdentifier: Assembly-CSharp::SciFiDungeon.Core.LevelDefinition
+  _id: level_01_crystal_caves
+  _displayName: Level 01 - Crystal Caves
+  _sceneName: Level_01_CrystalCaves
+  _order: 1
+  _objective: Cross the crystal caves, survive the bridge arena, and defeat the green
+    crystal spawner.
+  _loadingImage: {fileID: 0}
+  _music: {fileID: 0}
+  _ambience: {fileID: 0}
+  _unlockedByDefault: 1

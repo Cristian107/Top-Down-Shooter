@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 534f63531f1adda459fe3b7d8635638a, type: 3}
+  m_Name: inamic4
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  _kind: 2
+  _attackType: 0
+  _displayName: Stone Brute
+  _prefab: {fileID: 0}
+  _visualSprite: {fileID: 1088927533, guid: 20f7b39a47024a942a52b34a3252e3b7, type: 3}
+  _visualTint: {r: 1, g: 0.45, b: 0.35, a: 1}
+  _visualScale: 0.95
+  _maxHealth: 85
+  _damage: 18
+  _moveSpeed: 1.35
+  _attackRange: 1.45
+  _attackCooldown: 1.35
+  _detectionRadius: 14
+  _stoppingDistance: 0.7
+  _acceleration: 28
+  _obstacleAvoidanceDistance: 0.4
+  _obstacleAvoidanceWeight: 0.35
+  _projectilePrefab: {fileID: 0}
+  _projectileSpeed: 8
+  _projectileLifetime: 5
+  _projectileSpread: 0
+  _projectileSpawnOffset: {x: 0.35, y: 0}
+  _requiresLineOfSight: 1
+  _explosionRadius: 2.5
+  _explosionDamageMultiplier: 1
+  _targetLayers:
+    serializedVersion: 2
+    m_Bits: 64
+  _obstacleLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  _hitEffect: {fileID: 0}
+  _deathEffect: {fileID: 0}
+  _attackSound: {fileID: 0}
+  _deathSound: {fileID: 0}
+  _lootDrops: []

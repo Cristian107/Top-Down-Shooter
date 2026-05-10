@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 157c40ea163640b42873c147a0ad6963, type: 3}
+  m_Name: LaserGun
+  m_EditorClassIdentifier: 
+  Title: Laser Gun
+  Description: 
+  WorldSprite: {fileID: -1347789395, guid: 96105ebdbc880cb42a1eec1162e88642, type: 3}
+  UISprite: {fileID: 21300000, guid: 047be4157a3e89e4aa09f1beb3741c94, type: 3}
+  ShootSound: {fileID: 8300000, guid: a72055ddb65af40438ca919ecfad6bde, type: 3}
+  Crosshair: {fileID: 21300000, guid: 46c9b79ff2e6ef64dbae001a354ae947, type: 3}
+  Damage: 12
+  FireRate: 6
+  Distance: 90
+  MinRecoil: 0
+  MaxRecoil: 10
+  RecoilIncreasePerShot: 1
+  RecoilDecreaseSpeed: 5
+  RecoilDecayDelay: 0.3
+  IsAutomatic: 1
+  PelletsPerShot: 1
+  ShotsPerTrigger: 1
+  PierceCount: 3
+  MagazineSize: 30
+  ReloadTime: 2.2
+  IsProjectile: 0
+  ProjectilePrefab: {fileID: 7713103402055621080, guid: 0710490650409d0468d9c533a03dca1d, type: 3}
+  ProjectileSpeed: 80
+  ProjectileLifetime: 5
+  ProjectileVisualRotationOffset: -90
+  EnemyLayers:
+    serializedVersion: 2
+    m_Bits: 128
+  WallLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  ImpactEffects: {fileID: 11400000, guid: 947a3614bd560fe489cbbe00f48255c5, type: 2}

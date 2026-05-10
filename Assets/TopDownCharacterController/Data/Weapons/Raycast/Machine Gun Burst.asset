@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 157c40ea163640b42873c147a0ad6963, type: 3}
+  m_Name: Machine Gun Burst
+  m_EditorClassIdentifier: 
+  Title: Burst Rifle
+  Description: Fires a burst of three rounds per trigger pull.
+  WorldSprite: {fileID: 902892910, guid: 96105ebdbc880cb42a1eec1162e88642, type: 3}
+  UISprite: {fileID: 21300000, guid: 7b69e38fa9ca09c4e87902be47100675, type: 3}
+  ShootSound: {fileID: 8300000, guid: 80de4c293acbaf944a3fe3581f928760, type: 3}
+  Crosshair: {fileID: 21300000, guid: 7b3f68a4bca19aa47830bf861683323e, type: 3}
+  Damage: 12
+  FireRate: 6
+  Distance: 90
+  MinRecoil: 0
+  MaxRecoil: 10
+  RecoilIncreasePerShot: 1
+  RecoilDecreaseSpeed: 4
+  RecoilDecayDelay: 0.3
+  IsAutomatic: 0
+  PelletsPerShot: 1
+  ShotsPerTrigger: 3
+  PierceCount: 3
+  MagazineSize: 30
+  ReloadTime: 2.2
+  IsProjectile: 0
+  ProjectilePrefab: {fileID: 7713103402055621080, guid: b6cd3fe977795a241a0ea7cafb17254d, type: 3}
+  ProjectileSpeed: 80
+  ProjectileLifetime: 5
+  ProjectileVisualRotationOffset: -90
+  EnemyLayers:
+    serializedVersion: 2
+    m_Bits: 192
+  WallLayers:
+    serializedVersion: 2
+    m_Bits: 256
+  ImpactEffects: {fileID: 11400000, guid: 947a3614bd560fe489cbbe00f48255c5, type: 2}
